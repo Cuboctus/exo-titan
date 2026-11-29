@@ -2061,7 +2061,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -13, y: -18}
+  m_AnchoredPosition: {x: -18, y: -35}
   m_SizeDelta: {x: 400, y: 354}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &1954022535
@@ -2084,7 +2084,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5586131210271655495, guid: 5c82e653c81c7d94493e0f6b4558fb05, type: 3}
+  m_Sprite: {fileID: -9134497520138252144, guid: 31dbdb8261e11e949878485b776face7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2220,58 +2220,6 @@ PrefabInstance:
     - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
       propertyPath: m_Enabled
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftArm.xNegative
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftArm.xPositive
-      value: 18
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftArm.zPositive
-      value: 17
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftLeg.xNegative
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftLeg.xPositive
-      value: 33
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftLeg.zNegative
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: leftLeg.zPositive
-      value: 22
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: rightArm.xNegative
-      value: 24
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: rightArm.xPositive
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: rightArm.zNegative
-      value: 23
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: rightLeg.xNegative
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: rightLeg.zNegative
-      value: 26
-      objectReference: {fileID: 0}
-    - target: {fileID: 2377683487885120449, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
-      propertyPath: rightLeg.zPositive
-      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 5235901105053480728, guid: e2b9981b374cdff4d84f0e4f2ee4777e, type: 3}
       propertyPath: m_Constraints
